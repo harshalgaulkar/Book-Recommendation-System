@@ -62,7 +62,7 @@ Book-Recommendation-System/
 
 Clone the repository
 
-git clone https://github.com/your-username/book-recommendation-system.git
+git clone https://github.com/harshalgaulkar/Book-Recommendation-System
 
 
 Navigate to project folder
